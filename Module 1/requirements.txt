@@ -1,0 +1,27 @@
+# UrbanEye Module 1 — Dependencies
+# ===================================
+# Core ML
+torch>=2.1.0
+torchvision>=0.16.0
+transformers>=4.40.0
+accelerate>=0.28.0
+
+# QLoRA / PEFT
+peft>=0.10.0
+bitsandbytes>=0.43.0
+trl>=0.8.0
+
+# Data & Vision
+Pillow>=10.0.0
+opencv-python>=4.8.0
+numpy>=1.24.0
+pandas>=2.0.0
+scikit-learn>=1.3.0
+h5py>=3.9.0
+
+# Config & Logging
+pyyaml>=6.0
+tqdm>=4.65.0
+
+# Optional: sentence-transformers for Module 3 interop
+sentence-transformers>=2.6.0
